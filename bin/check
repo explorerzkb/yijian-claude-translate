@@ -12,6 +12,7 @@ node --test tests/*.test.mjs
 printf '\n隔离回归 · 无客户端的临时根目录\n'
 python3 -I -B lab/test_cage.py
 python3 -I -B lab/test_window.py
+python3 -I -B tests/setup_pty.py
 python3 -I -B lab/cage.py mock
 if [[ ${1:-} == '--timing' ]]; then
   printf '\n计时对照 · 两种工作进程用同一个本地模拟服务\n'

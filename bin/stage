@@ -36,6 +36,7 @@ import fs from 'node:fs'
 const path=process.argv[2]
 fs.writeFileSync(path,fs.readFileSync(path,'utf8').replace("nodePath = ''", "nodePath = "+JSON.stringify(process.execPath)))
 JS
+    if [[ ${YIJIAN_PATH_ONLY:-} == 1 ]]; then printf "%s\n" "$build"; exit 0; fi
     echo "已生成独立副本 $build"
     echo "配置 $dir/config.json"
     echo '尚未加载到任何会话。'

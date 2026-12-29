@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# Local install only. Never discover or start a client here.
+set -euo pipefail
+umask 077
+cd -- "$(dirname -- "$0")/.."
+profile=${1:-main}
+[[ $# -le 1 && $profile =~ ^[a-zA-Z0-9_-]+$ ]] || { echo 'Usage: bash bin/setup [profile]' >&2; exit 2; }
+dir="$HOME/.local/share/cc-translate/$profile"
+target="$dir/start"
+if [[ -L $target || ( -e $target && ! -f $target ) ]] ||
+   { [[ -f $target ]] && ! grep -qxF '# Yi Jian managed launcher' "$target"; }; then
+  echo '目标已有其他启动器，未覆盖。' >&2; exit 1
+fi
+build=$(YIJIAN_PATH_ONLY=1 bash bin/stage prepare "$profile")
+[[ $build == "$dir"/build.* && -d $build ]]
+mkdir "$build/bin"
+sed 's|\.\./mod/core/provider\.mjs|../core/provider.mjs|' bin/key.mjs >"$build/bin/key.mjs"
+cp LICENSE LICENSE-MIT-v0.4.0 THIRD_PARTY_NOTICES.md "$build/"
+tmp=$(mktemp "$dir/.start.XXXXXXXX")
+trap 'rm -f -- "$tmp"' EXIT
+{
+  echo '#!/bin/bash'
+  echo '# Yi Jian managed launcher'
+  printf 'build=%q\nnode=%q\n' "$build" "$(node -p process.execPath)"
+  cat bin/start.bash
+} > "$tmp"
+chmod 700 "$tmp"
+if [[ -f $target ]]; then cp -- "$target" "$build/previous-start"; fi
+mv -T -- "$tmp" "$target"
+echo "已安装到 $dir。启动时再输入密钥，密钥不会回显。"
+echo "启动  $target"
+echo "离线检查  $target --doctor"
