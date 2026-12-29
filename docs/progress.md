@@ -6,7 +6,7 @@
 
 | 目的 | 从这里开始 |
 |---|---|
-| 看效果 | [中文首页](../README.zh-CN.md) 和 [使用说明](../使用说明.md)。`node tests/demo.mjs` 使用固定译文，无需密钥或客户端 |
+| 看效果 | [中文首页](../README.md) 和 [使用说明](../使用说明.md)。`node tests/demo.mjs` 使用固定译文，无需密钥或客户端 |
 | 安装、更新、退出 | [试用手册](use.md) 说明密钥、数据去向、缓存、独立配置和卸载。[安装助手说明](../agent.md) 可交给本地 Agent |
 | 看产品为什么这样做 | [设计决策](decisions.md)、[界面与语言分工](reading.md)、[候选项目比较](research.md) |
 | 排查错译或延迟 | [口述、语境与模型实验](experiments.md)、[译文复核](quality.md)、[性能与故障记录](verification.md) |
