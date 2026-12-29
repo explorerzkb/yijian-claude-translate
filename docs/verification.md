@@ -56,7 +56,7 @@
 
 逐字输入后停 0.8 秒，预译开启时还要等 865 ms。完整插入且有结束标点的长句停 250 ms 即开始预译，常规逐字输入等 650 ms。改口那次发生两次翻译请求，仅提交一次最后的稿件。**提前请求会把草稿交给翻译端**，默认仍关闭。此前真实 DeepSeek 的[独立实测](quality.md)不包含真实 CC，不把这些耗时简单相加。
 
-## 当前构建 · 可在无订阅时复现
+## 0.4.0 构建 · 可在无订阅时复现
 
 在项目根目录运行 `bash bin/check --timing`，或只看演示 `node tests/demo.mjs`。测试使用临时配置、合成文本、回环 HTTP 和可控故障。无客户端的隔离检查还需要[指定 WSL 条件](../lab/README.md)。
 
@@ -127,4 +127,4 @@
 - [122.58 秒长任务](evidence/endurance.txt)中三次间隔各 40 秒，工作进程约 30.1 秒空闲退出，再次口述各自唤醒。三次追加按序到达一次，共八次翻译，主流有 12 次心跳。所有请求共 24 次心跳，不能据此把任务数翻倍。
 - [76.379 秒加速排练](evidence/rehearsal.txt)在同一任务内完成 12 次工具调用和 12 条追加。13 次主请求、26 次翻译、1 个工作进程。**一小时版本只走完前三个检查点，随后提前停止。没有一小时通过结果。**
 - [55 项声明检查](evidence/types.json)只比较所用的关键类型和渲染属性，未展开全部间接类型。对比 [v2.1.337](https://github.com/anthropics/claude-code/blob/v2.1.337/mods/types/claude-code.d.ts) 和 [v2.1.358](https://github.com/anthropics/claude-code/blob/v2.1.358/mods/types/claude-code.d.ts#L15862-L15894)，发现 PromptHint 新增可选的 `isShellMode`，AbovePrompt 新增可选的 `isFocused`。只读扫描没有启动第二个版本。[Mods 运行时限](https://code.claude.com/docs/en/plugins/mods/reference)也会变，2.1.337 按键钩子只有 50 ms，普通提交钩子约 10 秒。本项目从回车开始独立计时约 7.8 秒，以便先返回明确失败。
-- 暂时只列 2.1.337。插件加载失败或钩子被宿主跳过时，无法凭插件保证任何拦截。今后每个构建都需检查来源、[官方更新记录](https://github.com/anthropics/claude-code/blob/v2.1.358/CHANGELOG.md)、公开接口、两轮隔离和真实回放。没有授权则只做离线工作。当前未验证 Windows Terminal 的真实 IME、原生手感、真实 Claude、联网订阅、富媒体、第三方入口、旧版或新版运行行为。
+- 0.4.0 当时只列 2.1.337。0.5.0 新增的 2.1.358 回放见页首。插件加载失败或钩子被宿主跳过时，无法凭插件保证任何拦截。今后每个构建都需检查来源、[官方更新记录](https://github.com/anthropics/claude-code/blob/v2.1.358/CHANGELOG.md)、公开接口、两轮隔离和真实回放。没有授权则只做离线工作。当前未验证 Windows Terminal 的真实 IME、原生手感、真实 Claude、联网订阅、富媒体、第三方入口、旧版或新版运行行为。
