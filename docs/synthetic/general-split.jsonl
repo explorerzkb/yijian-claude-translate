@@ -1,0 +1,8 @@
+{"id":"design","model":"deepseek-flash","to":"en","calls":3,"input":781,"output":100,"split":true,"status":200,"served":"deepseek-flash","text":"I'm not trying to make it fancier. When turning the page, first let the secondary notes fade out; don't change the position of the body text, and keep the line spacing as well. Wait until the finger is released before the page number appears, so my gaze isn't pulled away halfway through reading.","ms":2715}
+{"id":"response","model":"deepseek-flash","to":"zh","calls":2,"input":411,"output":40,"split":true,"status":200,"served":"deepseek-flash","text":"这个修复看起来很有希望，但我还没有确认原因。没有部署任何东西。","ms":1185}
+{"id":"progress","model":"deepseek-flash","to":"zh","calls":2,"input":411,"output":37,"split":true,"status":200,"served":"deepseek-flash","text":"我还在检查第二个窗口。第一个没有丢失它的草稿。","ms":888}
+{"id":"table","model":"deepseek-flash","to":"zh","calls":3,"input":648,"output":100,"split":true,"status":200,"served":"deepseek-flash","text":"| 更改 | 状态 |\n| --- | --- |\n| 恢复草稿 | 未测试 |\n| 导出 | 已通过 |","ms":1951}
+{"id":"fence","model":"deepseek-flash","to":"zh","calls":2,"input":415,"output":44,"split":true,"status":200,"served":"deepseek-flash","text":"回退方案精确保留`label`。\n\n```js\nconst label = \"返回\";\n```\n\n在备份完成之前不要运行这个。","ms":1051}
+{"id":"markdown","model":"deepseek-flash","to":"zh","calls":4,"input":809,"output":71,"split":true,"status":200,"served":"deepseek-flash","text":"## 改动了什么\n\n- 已将草稿保存到本地。\n- 没有上传截图。\n\n> 名称保持与输入时完全一致。","ms":1781}
+{"id":"edge","model":"deepseek-flash","to":"zh","calls":2,"input":410,"output":42,"split":true,"status":200,"served":"deepseek-flash","text":"除非两项检查都通过，否则保持该功能禁用。超时并不等于批准。","ms":821}
+{"reservedUSD":0.033603,"peakEstimateUSD":0.001686,"total":7,"passed":7}

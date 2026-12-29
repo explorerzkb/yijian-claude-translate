@@ -1,0 +1,8 @@
+node_modules/
+.env*
+*.key
+*.log
+.claude/
+mod/.claude-plugin/types/
+__pycache__/
+.checkpoints/

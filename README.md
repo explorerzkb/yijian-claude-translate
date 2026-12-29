@@ -1,0 +1,45 @@
+# Yi Jian · 译见
+
+Think in Chinese. Work with Claude Code in English.
+
+A translation layer for the native terminal. Type, dictate, and send follow-ups in Chinese. Ordinary prompts are translated into English before submission; replies are translated for local display. The editor, queue, tools, and permissions remain Claude Code's.
+
+![Offline demo](assets/demo.gif)
+
+[简体中文](README.zh-CN.md) · [Usage (中文)](使用说明.md) · [Verification](docs/verification.md)
+
+## Try the demo
+
+Node.js 24+ is enough for the offline demo. No Claude Code, subscription, or API key is needed.
+
+```bash
+node tests/demo.mjs
+```
+
+The animation shows captured output from the local fixture and simulated host. See the [isolated-client lab](lab/README.md) for the native interface trial.
+
+## Use it in a conversation
+
+Write normally and press Enter. To inspect an English draft, press F9, then Enter to confirm or Tab to edit. Follow-ups use the native queue.
+
+| Command | What it does |
+| --- | --- |
+| /zh both | Read Chinese and English together; keep code once |
+| /zh en /zh zh | Show original English or return to Chinese |
+| /zh retry | Retry a display translation without rerunning the task |
+| /zh off | Disable translation and return to native submission |
+
+If a translation fails, a draft stays unsent, or the original response stays visible. This assumes the plugin has loaded and its hooks are active.
+
+## Current scope
+
+Experimental v0.4.0. WSL2 / Linux Claude Code 2.1.337 was tested in isolation against simulated services. This is not a production-account validation. Newer client versions and recent shortcut changes have not been verified on a real client.
+
+- [Setup, privacy, and rollback](docs/use.md)
+- [Interface and keyboard details](docs/reading.md)
+- [Test evidence and limitations](docs/verification.md)
+- [Translation quality](docs/quality.md)
+
+Remote translation sends selected natural-language text to the configured provider. Unsubmitted draft translation is off by default. Preserve complex literals with backticks or fenced code; do not use sensitive material. Files, tool results and other entry points are not necessarily English.
+
+Independent project, not affiliated with Anthropic. MIT license.

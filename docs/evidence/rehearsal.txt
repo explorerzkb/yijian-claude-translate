@@ -1,0 +1,64 @@
+PASS uid=2000 PID=1 isolated user/net/mnt/pid/uts/ipc, no capabilities, seccomp inherited, private root + PTY, no host FD
+PASS loopback reachable; host sentinel refused; IPv4/IPv6 unreachable; VSOCK, packet and netlink denied
+PASS private devpts + tmux UTF-8 subprocess round trip
+PASS local gateway token / SSE / progress + tools / choices / permission fixture / 400 / disconnect / timeout / translation / cache
+PASS held Node worker / split and combined frames / cache / different session rejected
+
+Verified separate client copy e102f57520196574
+PASS uid=2000 PID=1 isolated user/net/mnt/pid/uts/ipc, no capabilities, seccomp inherited, private root + PTY, no host FD
+PASS loopback reachable; host sentinel refused; IPv4/IPv6 unreachable; VSOCK, packet and netlink denied
+PASS private devpts + tmux UTF-8 subprocess round trip
+PASS plugin validate (local profile only)
+PASS stream began 1
+PASS tool result arrived 1
+PASS ordered English history and latest tool marker 1
+soak step 1 elapsed ms 6605
+PASS stream began 2
+PASS tool result arrived 2
+PASS ordered English history and latest tool marker 2
+soak step 2 elapsed ms 12845
+PASS stream began 3
+PASS tool result arrived 3
+PASS ordered English history and latest tool marker 3
+soak step 3 elapsed ms 19192
+PASS stream began 4
+PASS tool result arrived 4
+PASS ordered English history and latest tool marker 4
+soak step 4 elapsed ms 25493
+PASS stream began 5
+PASS tool result arrived 5
+PASS ordered English history and latest tool marker 5
+soak step 5 elapsed ms 31810
+PASS stream began 6
+PASS tool result arrived 6
+PASS ordered English history and latest tool marker 6
+soak step 6 elapsed ms 38166
+PASS stream began 7
+PASS tool result arrived 7
+PASS ordered English history and latest tool marker 7
+soak step 7 elapsed ms 44478
+PASS stream began 8
+PASS tool result arrived 8
+PASS ordered English history and latest tool marker 8
+soak step 8 elapsed ms 50801
+PASS stream began 9
+PASS tool result arrived 9
+PASS ordered English history and latest tool marker 9
+soak step 9 elapsed ms 57079
+PASS stream began 10
+PASS tool result arrived 10
+PASS ordered English history and latest tool marker 10
+soak step 10 elapsed ms 63401
+PASS stream began 11
+PASS tool result arrived 11
+PASS ordered English history and latest tool marker 11
+soak step 11 elapsed ms 69707
+PASS stream began 12
+PASS tool result arrived 12
+PASS ordered English history and latest tool marker 12
+soak step 12 elapsed ms 76028
+PASS twelve queued follow-ups appear once in order on disk
+PASS English stages, twelve files preserved
+PASS exact translation and primary request counts
+soak totals rehearsal 76379 ms 1 workers 13 main 26 translations 24 primary pings
+PASS worker stopped after soak

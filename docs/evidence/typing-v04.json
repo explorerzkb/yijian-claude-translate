@@ -1,0 +1,111 @@
+{
+  "simulatedMs": 970,
+  "editUs": {
+    "type": {
+      "n": 2000,
+      "median": 1,
+      "p95": 3
+    },
+    "paste": {
+      "n": 500,
+      "median": 1,
+      "p95": 1
+    },
+    "long": {
+      "n": 100,
+      "median": 2,
+      "p95": 4
+    }
+  },
+  "submitMs": [
+    {
+      "kind": "paste",
+      "preview": false,
+      "rest": 0,
+      "change": false,
+      "requestsBeforeEnter": 0,
+      "calls": 1,
+      "delivered": 1,
+      "afterEnter": 1046
+    },
+    {
+      "kind": "paste",
+      "preview": false,
+      "rest": 800,
+      "change": false,
+      "requestsBeforeEnter": 0,
+      "calls": 1,
+      "delivered": 1,
+      "afterEnter": 1015
+    },
+    {
+      "kind": "paste",
+      "preview": true,
+      "rest": 0,
+      "change": false,
+      "requestsBeforeEnter": 0,
+      "calls": 1,
+      "delivered": 1,
+      "afterEnter": 1047
+    },
+    {
+      "kind": "paste",
+      "preview": true,
+      "rest": 800,
+      "change": false,
+      "requestsBeforeEnter": 1,
+      "calls": 1,
+      "delivered": 1,
+      "afterEnter": 462
+    },
+    {
+      "kind": "paste",
+      "preview": true,
+      "rest": 1500,
+      "change": false,
+      "requestsBeforeEnter": 1,
+      "calls": 1,
+      "delivered": 1,
+      "afterEnter": 1
+    },
+    {
+      "kind": "type",
+      "preview": true,
+      "rest": 800,
+      "change": false,
+      "requestsBeforeEnter": 1,
+      "calls": 1,
+      "delivered": 1,
+      "afterEnter": 865
+    },
+    {
+      "kind": "paste",
+      "preview": true,
+      "rest": 80,
+      "change": true,
+      "requestsBeforeEnter": 1,
+      "calls": 2,
+      "delivered": 1,
+      "afterEnter": 986
+    }
+  ],
+  "draftRequests": 0,
+  "cageFive": {
+    "native": {
+      "gateway": 40,
+      "delta": 0,
+      "target": 177,
+      "requests": 0,
+      "englishVisible": 5,
+      "beforeTarget": 0
+    },
+    "prototype": {
+      "gateway": 127,
+      "delta": 85,
+      "target": 309,
+      "requests": 10,
+      "englishVisible": 0,
+      "beforeTarget": 0
+    }
+  }
+}

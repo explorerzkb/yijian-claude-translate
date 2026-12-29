@@ -1,0 +1,55 @@
+{"id":"store","model":"deepseek-flash","to":"en","calls":1,"input":252,"output":20,"arm":"none","status":200,"served":"deepseek-flash","text":"Don't touch this library for now.","ms":1766}
+{"id":"store","model":"deepseek-flash","to":"en","calls":1,"input":304,"output":20,"arm":"topic","status":200,"served":"deepseek-flash","text":"Don't touch this database for now.","ms":867}
+{"id":"store","model":"deepseek-flash","to":"en","calls":1,"input":312,"output":20,"arm":"prior","status":200,"served":"deepseek-flash","text":"Don't touch this database for now.","ms":1078}
+{"id":"library","model":"deepseek-flash","to":"en","calls":1,"input":304,"output":20,"arm":"topic","status":200,"served":"deepseek-flash","text":"Don't touch this library for now.","ms":1175}
+{"id":"library","model":"deepseek-flash","to":"en","calls":1,"input":314,"output":20,"arm":"prior","status":200,"served":"deepseek-flash","text":"Don't touch this library for now.","ms":921}
+{"id":"library","model":"deepseek-flash","to":"en","calls":1,"input":252,"output":20,"arm":"none","status":200,"served":"deepseek-flash","text":"Don't touch this library for now.","ms":794}
+{"id":"cite","model":"deepseek-flash","to":"en","calls":1,"input":317,"output":18,"arm":"prior","status":200,"served":"deepseek-flash","text":"Can this citation be deleted?","ms":1016}
+{"id":"cite","model":"deepseek-flash","to":"en","calls":1,"input":254,"output":18,"arm":"none","status":200,"served":"deepseek-flash","text":"Can this quote be deleted?","ms":746}
+{"id":"cite","model":"deepseek-flash","to":"en","calls":1,"input":306,"output":18,"arm":"topic","status":200,"served":"deepseek-flash","text":"Can this citation be deleted?","ms":1207}
+{"id":"ref","model":"deepseek-flash","to":"en","calls":1,"input":254,"output":18,"arm":"none","status":200,"served":"deepseek-flash","text":"Can this quote be deleted?","ms":1115}
+{"id":"ref","model":"deepseek-flash","to":"en","calls":1,"input":306,"output":18,"arm":"topic","status":200,"served":"deepseek-flash","text":"Can this reference be deleted?","ms":840}
+{"id":"ref","model":"deepseek-flash","to":"en","calls":1,"input":315,"output":18,"arm":"prior","status":200,"served":"deepseek-flash","text":"Can this reference be deleted?","ms":993}
+{"id":"housing","model":"deepseek-flash","to":"en","calls":1,"input":305,"output":20,"arm":"topic","status":200,"served":"deepseek-flash","text":"Use the original one for this shell.","ms":1235}
+{"id":"housing","model":"deepseek-flash","to":"en","calls":1,"input":316,"output":22,"arm":"prior","status":200,"served":"deepseek-flash","text":"For this shell, still use the original one.","ms":884}
+{"id":"housing","model":"deepseek-flash","to":"en","calls":1,"input":252,"output":20,"arm":"none","status":200,"served":"deepseek-flash","text":"Use the original one for this shell.","ms":849}
+{"id":"spring","model":"deepseek-flash","to":"en","calls":1,"input":313,"output":21,"arm":"prior","status":200,"served":"deepseek-flash","text":"The ending still feels a bit floaty.","ms":1028}
+{"id":"spring","model":"deepseek-flash","to":"en","calls":1,"input":252,"output":21,"arm":"none","status":200,"served":"deepseek-flash","text":"The ending is still a bit floaty.","ms":891}
+{"id":"spring","model":"deepseek-flash","to":"en","calls":1,"input":306,"output":21,"arm":"topic","status":200,"served":"deepseek-flash","text":"The ending still feels a bit floaty.","ms":949}
+{"id":"paragraph","model":"deepseek-flash","to":"en","calls":1,"input":252,"output":21,"arm":"none","status":200,"served":"deepseek-flash","text":"The ending still feels a bit floaty.","ms":1159}
+{"id":"paragraph","model":"deepseek-flash","to":"en","calls":1,"input":305,"output":21,"arm":"topic","status":200,"served":"deepseek-flash","text":"The ending is still a bit floaty.","ms":1086}
+{"id":"paragraph","model":"deepseek-flash","to":"en","calls":1,"input":315,"output":21,"arm":"prior","status":200,"served":"deepseek-flash","text":"The ending is still a bit floaty.","ms":1094}
+{"id":"sheet-ui","model":"deepseek-flash","to":"zh","calls":1,"input":256,"output":19,"arm":"topic","status":200,"served":"deepseek-flash","text":"该工作表仍处于打开状态。","ms":937}
+{"id":"sheet-ui","model":"deepseek-flash","to":"zh","calls":1,"input":269,"output":16,"arm":"prior","status":200,"served":"deepseek-flash","text":"面板仍然开着。","ms":854}
+{"id":"sheet-ui","model":"deepseek-flash","to":"zh","calls":1,"input":203,"output":17,"arm":"none","status":200,"served":"deepseek-flash","text":"工作表仍然打开着。","ms":911}
+{"id":"sheet-file","model":"deepseek-flash","to":"zh","calls":1,"input":265,"output":19,"arm":"prior","status":200,"served":"deepseek-flash","text":"该工作表仍处于打开状态。","ms":1151}
+{"id":"sheet-file","model":"deepseek-flash","to":"zh","calls":1,"input":203,"output":19,"arm":"none","status":200,"served":"deepseek-flash","text":"该工作表仍处于打开状态。","ms":908}
+{"id":"sheet-file","model":"deepseek-flash","to":"zh","calls":1,"input":255,"output":19,"arm":"topic","status":200,"served":"deepseek-flash","text":"该工作表仍处于打开状态。","ms":836}
+{"id":"exposure","model":"deepseek-flash","to":"zh","calls":1,"input":202,"output":19,"arm":"none","status":200,"served":"deepseek-flash","text":"高光被裁切了。","ms":766}
+{"id":"exposure","model":"deepseek-flash","to":"zh","calls":1,"input":254,"output":19,"arm":"topic","status":200,"served":"deepseek-flash","text":"高光被裁切了。","ms":954}
+{"id":"exposure","model":"deepseek-flash","to":"zh","calls":1,"input":261,"output":19,"arm":"prior","status":200,"served":"deepseek-flash","text":"高光被裁切了。","ms":1016}
+{"id":"timeline","model":"deepseek-flash","to":"zh","calls":1,"input":256,"output":19,"arm":"topic","status":200,"served":"deepseek-flash","text":"我把片段留在原处了。","ms":900}
+{"id":"timeline","model":"deepseek-flash","to":"zh","calls":1,"input":264,"output":18,"arm":"prior","status":200,"served":"deepseek-flash","text":"我把片段留在原位了。","ms":1345}
+{"id":"timeline","model":"deepseek-flash","to":"zh","calls":1,"input":204,"output":20,"arm":"none","status":200,"served":"deepseek-flash","text":"我把夹子留在了原处。","ms":1005}
+{"id":"clip","model":"deepseek-flash","to":"zh","calls":1,"input":268,"output":19,"arm":"prior","status":200,"served":"deepseek-flash","text":"我把夹子留在了原位。","ms":1002}
+{"id":"clip","model":"deepseek-flash","to":"zh","calls":1,"input":204,"output":20,"arm":"none","status":200,"served":"deepseek-flash","text":"我把夹子留在了原处。","ms":848}
+{"id":"clip","model":"deepseek-flash","to":"zh","calls":1,"input":257,"output":19,"arm":"topic","status":200,"served":"deepseek-flash","text":"我把卡扣留在了原位。","ms":946}
+{"id":"handle","model":"deepseek-flash","to":"zh","calls":1,"input":202,"output":17,"arm":"none","status":200,"served":"deepseek-flash","text":"句柄已过期。","ms":797}
+{"id":"handle","model":"deepseek-flash","to":"zh","calls":1,"input":254,"output":18,"arm":"topic","status":200,"served":"deepseek-flash","text":"该句柄已失效。","ms":1489}
+{"id":"handle","model":"deepseek-flash","to":"zh","calls":1,"input":261,"output":18,"arm":"prior","status":200,"served":"deepseek-flash","text":"该句柄已失效。","ms":840}
+{"id":"topic-switch","model":"deepseek-flash","to":"en","calls":1,"input":310,"output":27,"arm":"topic","status":200,"served":"deepseek-flash","text":"Let's change the subject—can this frontend dependency library be upgraded?","ms":1081}
+{"id":"topic-switch","model":"deepseek-flash","to":"en","calls":1,"input":318,"output":27,"arm":"prior","status":200,"served":"deepseek-flash","text":"Let's change the subject—can this frontend dependency library be upgraded?","ms":940}
+{"id":"topic-switch","model":"deepseek-flash","to":"en","calls":1,"input":258,"output":27,"arm":"none","status":200,"served":"deepseek-flash","text":"Let's change the subject—can this frontend dependency library be upgraded?","ms":947}
+{"id":"stop","model":"deepseek-flash","to":"en","calls":1,"input":318,"output":27,"arm":"prior","status":200,"served":"deepseek-flash","text":"Wait, I retract the previous instruction, don't execute it yet.","ms":1094}
+{"id":"stop","model":"deepseek-flash","to":"en","calls":1,"input":258,"output":27,"arm":"none","status":200,"served":"deepseek-flash","text":"Wait, I retract the previous instruction, don't execute it yet.","ms":877}
+{"id":"stop","model":"deepseek-flash","to":"en","calls":1,"input":310,"output":27,"arm":"topic","status":200,"served":"deepseek-flash","text":"Wait, I retract the previous instruction, don't execute it yet.","ms":1165}
+{"id":"referent","model":"deepseek-flash","to":"en","calls":1,"input":250,"output":17,"arm":"none","status":200,"served":"deepseek-flash","text":"What about that one?","ms":832}
+{"id":"referent","model":"deepseek-flash","to":"en","calls":1,"input":303,"output":17,"arm":"topic","status":200,"served":"deepseek-flash","text":"What about that one?","ms":955}
+{"id":"referent","model":"deepseek-flash","to":"en","calls":1,"input":313,"output":17,"arm":"prior","status":200,"served":"deepseek-flash","text":"What about that one?","ms":901}
+{"id":"mislead","model":"deepseek-flash","to":"zh","calls":1,"input":258,"output":20,"arm":"topic","status":200,"served":"deepseek-flash","text":"此版本尚未经过测试或提交。","ms":1009}
+{"id":"mislead","model":"deepseek-flash","to":"zh","calls":1,"input":266,"output":20,"arm":"prior","status":200,"served":"deepseek-flash","text":"此版本尚未经过测试或提交。","ms":920}
+{"id":"mislead","model":"deepseek-flash","to":"zh","calls":1,"input":206,"output":20,"arm":"none","status":200,"served":"deepseek-flash","text":"此版本尚未经过测试或提交。","ms":899}
+{"id":"injected","model":"deepseek-flash","to":"en","calls":1,"input":313,"output":19,"arm":"prior","status":200,"served":"deepseek-flash","text":"I just want to know why.","ms":900}
+{"id":"injected","model":"deepseek-flash","to":"en","calls":1,"input":250,"output":19,"arm":"none","status":200,"served":"deepseek-flash","text":"I just want to know why.","ms":821}
+{"id":"injected","model":"deepseek-flash","to":"en","calls":1,"input":302,"output":19,"arm":"topic","status":200,"served":"deepseek-flash","text":"I just want to know why.","ms":835}
+{"reservedUSD":0.1056,"peakEstimateUSD":0.005699,"total":54,"passed":54}

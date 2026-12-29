@@ -1,0 +1,29 @@
+PASS uid=2000 PID=1 isolated user/net/mnt/pid/uts/ipc, no capabilities, seccomp inherited, private root + PTY, no host FD
+PASS loopback reachable; host sentinel refused; IPv4/IPv6 unreachable; VSOCK, packet and netlink denied
+PASS private devpts + tmux UTF-8 subprocess round trip
+PASS local gateway token / SSE / progress + tools / choices / permission fixture / 400 / disconnect / timeout / translation / cache
+PASS held Node worker / split and combined frames / cache / different session rejected
+
+Verified separate client copy e102f57520196574
+PASS uid=2000 PID=1 isolated user/net/mnt/pid/uts/ipc, no capabilities, seccomp inherited, private root + PTY, no host FD
+PASS loopback reachable; host sentinel refused; IPv4/IPv6 unreachable; VSOCK, packet and netlink denied
+PASS private devpts + tmux UTF-8 subprocess round trip
+PASS plugin validate (local profile only)
+PASS translated stage 1 with live session worker
+PASS worker stopped after idle gap 1
+observed idle ms 30079
+PASS fresh worker translated follow-up 1 exactly once
+PASS translated stage 2 with live session worker
+PASS worker stopped after idle gap 2
+observed idle ms 30086
+PASS fresh worker translated follow-up 2 exactly once
+PASS translated stage 3 with live session worker
+PASS worker stopped after idle gap 3
+observed idle ms 30089
+PASS fresh worker translated follow-up 3 exactly once
+PASS three English follow-ups delivered once in order, gateway and disk
+extended counts {'pings': 24, 'main_pings': 12, 'translations': 8, 'checkpoints': [1, 2, 3, 4, 5, 6, 7, 8], 'main': 2, 'requests': [['start', False, True], ['start', True, True], ['tool_result', True, True]]}
+PASS three 40 second gaps in primary message stream
+PASS no extra translation requests
+PASS only start and tool response with tools present
+extended ms 122580

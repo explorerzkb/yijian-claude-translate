@@ -1,0 +1,33 @@
+bash bin/check · 2026-12-29 UTC
+ℹ tests 148
+ℹ suites 0
+ℹ pass 148
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6389.601747
+
+隔离回归 · 无客户端的临时根目录
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.121s
+
+OK
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 0.027s
+
+OK
+PASS uid=2000 PID=1 isolated user/net/mnt/pid/uts/ipc, no capabilities, seccomp inherited, private root + PTY, no host FD
+PASS loopback reachable; host sentinel refused; IPv4/IPv6 unreachable; VSOCK, packet and netlink denied
+PASS private devpts + tmux UTF-8 subprocess round trip
+PASS hands-on relay in private PTY / UTF-8 / cursor keys / bracketed paste / resize
+PASS local gateway token / SSE / progress + tools / choices / permission fixture / 400 / disconnect / timeout / translation / cache
+PASS held Node worker / split and combined frames / cache / different session rejected
+mock PTY 110 | Cogitating…  深思 (12s · 300 tokens) esc to interrupt · 中断 模型 · /model
+mock PTY 72 | Cogitating…  深思 (12s · 300 tokens) esc to interrupt · 中断 模型 · /model
+mock PTY 64 | Cogitating… (12s · 300 tokens) esc to interrupt /model
+mock PTY 48 | Cogitating… (12s · 300 tokens) esc to interrupt /model
+mock PTY 92 | Cogitating…  深思 (12s · 300 tokens) esc to interrupt · 中断 模型 · /model
+PASS synthetic render host in real PTY / CJK words / native labels / resize

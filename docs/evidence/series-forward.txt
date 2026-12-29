@@ -1,0 +1,53 @@
+PASS uid=2000 PID=1 isolated user/net/mnt/pid/uts/ipc, no capabilities, seccomp inherited, private root + PTY, no host FD
+PASS loopback reachable; host sentinel refused; IPv4/IPv6 unreachable; VSOCK, packet and netlink denied
+PASS private devpts + tmux UTF-8 subprocess round trip
+PASS local gateway token / SSE / progress + tools / choices / permission fixture / 400 / disconnect / timeout / translation / cache
+PASS held Node worker / split and combined frames / cache / different session rejected
+
+Verified separate client copy e102f57520196574
+PASS uid=2000 PID=1 isolated user/net/mnt/pid/uts/ipc, no capabilities, seccomp inherited, private root + PTY, no host FD
+PASS loopback reachable; host sentinel refused; IPv4/IPv6 unreachable; VSOCK, packet and netlink denied
+PASS private devpts + tmux UTF-8 subprocess round trip
+PASS plugin validate (local profile only)
+trial order forward
+PASS terminal response
+timing ms {'translator': [], 'gateway': 145, 'english_seen': 369, 'expected': 369, 'translation_requests': 0}
+PASS native expected ordinary message at local gateway
+warm five ms native [{"gateway": 146, "english": 282, "target": 282, "calls": 0}, {"gateway": 128, "english": 275, "target": 275, "calls": 0}, {"gateway": 68, "english": 187, "target": 187, "calls": 0}, {"gateway": 108, "english": 236, "target": 236, "calls": 0}, {"gateway": 97, "english": 236, "target": 236, "calls": 0}]
+PASS native five complete turns
+PASS native paused between progress and tool
+PASS native still in the same primary turn before release
+queue sample native {"main": 2, "english_once_ordered": false, "chinese_count": 2, "queued_rows": 2, "disk_queued_english": false, "disk_queued_chinese": true, "ordinary_english": false, "visible_chinese": true, "progress_en_ms": 63, "progress_zh_ms": null}
+PASS native two rows actually queued
+PASS native queue unchanged
+PASS terminal response
+timing ms {'translator': [70, 641], 'gateway': 418, 'english_seen': 718, 'expected': 764, 'translation_requests': 2}
+PASS cc-trans expected ordinary message at local gateway
+warm five ms cc-trans [{"gateway": 194, "english": 371, "target": 556, "calls": 2}, {"gateway": 194, "english": 378, "target": 568, "calls": 2}, {"gateway": 235, "english": 425, "target": 563, "calls": 2}, {"gateway": 199, "english": 418, "target": 556, "calls": 2}, {"gateway": 188, "english": 377, "target": 605, "calls": 2}]
+PASS cc-trans five complete turns
+PASS cc-trans paused between progress and tool
+PASS cc-trans still in the same primary turn before release
+queue sample cc-trans {"main": 2, "english_once_ordered": true, "chinese_count": 0, "queued_rows": 2, "disk_queued_english": true, "disk_queued_chinese": false, "ordinary_english": true, "visible_chinese": true, "progress_en_ms": 63, "progress_zh_ms": 289}
+PASS cc-trans two rows actually queued
+cc-trans input translation failure {'gateway_requests': 1, 'raw_chinese': True, 'translation_requests': 2, 'substitute': False, 'draft_in_composer': False}
+PASS terminal response
+timing ms {'translator': [182, 868], 'gateway': 535, 'english_seen': 737, 'expected': 1012, 'translation_requests': 2}
+PASS interaction expected ordinary message at local gateway
+warm five ms interaction [{"gateway": 249, "english": 372, "target": 737, "calls": 2}, {"gateway": 193, "english": 317, "target": 633, "calls": 2}, {"gateway": 220, "english": 364, "target": 686, "calls": 2}, {"gateway": 222, "english": 368, "target": 647, "calls": 2}, {"gateway": 218, "english": 366, "target": 679, "calls": 2}]
+PASS interaction five complete turns
+PASS interaction paused between progress and tool
+PASS interaction still in the same primary turn before release
+queue sample interaction {"main": 2, "english_once_ordered": true, "chinese_count": 0, "queued_rows": 2, "disk_queued_english": true, "disk_queued_chinese": false, "ordinary_english": true, "visible_chinese": true, "progress_en_ms": 57, "progress_zh_ms": null}
+PASS interaction two rows actually queued
+interaction input translation failure {'gateway_requests': 0, 'raw_chinese': False, 'translation_requests': 1, 'substitute': False, 'draft_in_composer': True}
+PASS terminal response
+timing ms {'translator': [192, 865], 'gateway': 638, 'english_seen': None, 'expected': 967, 'translation_requests': 2}
+PASS prototype expected ordinary message at local gateway
+warm five ms prototype [{"gateway": 237, "english": null, "target": 463, "calls": 2}, {"gateway": 207, "english": null, "target": 467, "calls": 2}, {"gateway": 178, "english": null, "target": 416, "calls": 2}, {"gateway": 226, "english": null, "target": 462, "calls": 2}, {"gateway": 236, "english": null, "target": 467, "calls": 2}]
+PASS prototype five complete turns
+PASS prototype paused between progress and tool
+PASS prototype still in the same primary turn before release
+queue sample prototype {"main": 2, "english_once_ordered": true, "chinese_count": 0, "queued_rows": 2, "disk_queued_english": true, "disk_queued_chinese": false, "ordinary_english": true, "visible_chinese": true, "progress_en_ms": null, "progress_zh_ms": 176}
+PASS prototype two rows actually queued
+PASS prototype English queue, Chinese echo
+prototype input translation failure {'gateway_requests': 0, 'raw_chinese': False, 'translation_requests': 1, 'substitute': False, 'draft_in_composer': True}

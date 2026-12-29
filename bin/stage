@@ -1,0 +1,68 @@
+#!/usr/bin/env bash
+# Local copies only. This script never runs Claude Code.
+set +x
+set -euo pipefail
+umask 077
+root="$(cd -- "$(dirname -- "$0")/.." && pwd -P)"
+profile=${2:-main}
+[[ "$profile" =~ ^[a-zA-Z0-9_-]+$ ]] || { echo '配置名只接受英文、数字、_ 和 -' >&2; exit 2; }
+dir="$HOME/.local/share/cc-translate/$profile"
+[[ "$HOME" == /* && "$HOME" != / && ! -L "${dir%/*}" && ! -L "$dir" && ! -L "$dir/config.json" ]] ||
+  { echo '请使用独立的 Linux 配置目录和普通配置文件' >&2; exit 1; }
+if [[ -e "$dir" && ( ! -d "$dir" || ! -O "$dir" ) ]]; then
+  echo '该路径必须是本人拥有的目录' >&2
+  exit 1
+fi
+case "${1:-}" in
+  prepare)
+    node -e 'if(parseInt(process.versions.node)<24)process.exit(1)' || { echo '需要 Node 24+' >&2; exit 1; }
+    mkdir -p "$dir"
+    [[ ! -L "$dir" && -O "$dir" ]] || exit 1
+    chmod 700 "$dir"
+    if [[ ! -e "$dir/config.json" ]]; then
+      cp "$root/config.example.json" "$dir/config.json"
+      chmod 600 "$dir/config.json"
+    fi
+    build="$(mktemp -d "$dir/build.XXXXXXXX")"
+    # Only copy distributable files. Keep editor state, generated types and
+    # any local files in the checkout out of the loadable plugin.
+    mkdir "$build"/{.claude-plugin,hooks,core}
+    cp "$root/mod"/{runtime.mjs,README.md} "$build/"
+    cp "$root/mod/.claude-plugin/plugin.json" "$build/.claude-plugin/"
+    cp "$root/mod/hooks/"{hooks.json,register.mjs,composer.mjs,transcript.mjs,channel.mjs,session.mjs,speech.mjs,correction.mjs,surfaces.mjs,lexicon.mjs} "$build/hooks/"
+    cp "$root/mod/core/"{context,document,intent,provider,worker}.mjs "$build/core/"
+    node --input-type=module - "$build/runtime.mjs" <<'JS'
+import fs from 'node:fs'
+const path=process.argv[2]
+fs.writeFileSync(path,fs.readFileSync(path,'utf8').replace("nodePath = ''", "nodePath = "+JSON.stringify(process.execPath)))
+JS
+    echo "已生成独立副本 $build"
+    echo "配置 $dir/config.json"
+    echo '尚未加载到任何会话。'
+    ;;
+  key)
+    [[ -t 0 && -f "$dir/config.json" ]] || { echo '先 prepare，再在交互终端设置密钥' >&2; exit 1; }
+    node --input-type=module - "$dir" "$root" <<'JS'
+import fs from 'node:fs'
+import {pathToFileURL} from 'node:url'
+const {endpoint}=await import(pathToFileURL(process.argv[3]+'/mod/core/provider.mjs'))
+const url=endpoint(JSON.parse(fs.readFileSync(process.argv[2]+'/config.json')))
+if(url.protocol!=='https:')process.exit(1)
+console.error('仅绑定 '+url.href+'，将自动去除汉字')
+JS
+    unset value
+    IFS= read -rs -p '翻译服务密钥（不回显） ' value
+    printf '\n'
+    printf '%s' "$value" | node "$root/bin/key.mjs" "$dir"
+    unset value
+    ;;
+  clear)
+    [[ -f "$dir/config.json" && ! -L "$dir" ]] || exit 1
+    rm -rf -- "$dir/cache"
+    ;;
+  remove)
+    [[ -f "$dir/config.json" && ! -L "$dir" ]] || exit 1
+    rm -rf -- "$dir"
+    ;;
+  *) echo '用法 bash bin/stage prepare|key|clear|remove [配置名]' >&2; exit 2 ;;
+esac

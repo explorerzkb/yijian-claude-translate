@@ -1,0 +1,11 @@
+{
+  "endpoint": "https://api.deepseek.com/chat/completions",
+  "model": "deepseek-flash",
+  "jsonMode": true,
+  "timeoutMs": 12000,
+  "batchSize": 2200,
+  "cacheHours": 72,
+  "contextMode": "topic",
+  "saveEcho": false,
+  "glossary": {}
+}

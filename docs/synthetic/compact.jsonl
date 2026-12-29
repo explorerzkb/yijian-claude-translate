@@ -1,0 +1,35 @@
+{"id":"store","model":"deepseek-flash","to":"en","calls":1,"input":304,"output":20,"arm":"compact","status":200,"served":"deepseek-flash","text":"Don't touch this database for now.","ms":2239}
+{"id":"library","model":"deepseek-flash","to":"en","calls":1,"input":304,"output":20,"arm":"compact","status":200,"served":"deepseek-flash","text":"Don't touch this library for now.","ms":931}
+{"id":"cite","model":"deepseek-flash","to":"en","calls":1,"input":306,"output":18,"arm":"compact","status":200,"served":"deepseek-flash","text":"Can this citation be deleted?","ms":936}
+{"id":"ref","model":"deepseek-flash","to":"en","calls":1,"input":306,"output":18,"arm":"compact","status":200,"served":"deepseek-flash","text":"Can this reference be deleted?","ms":883}
+{"id":"housing","model":"deepseek-flash","to":"en","calls":1,"input":305,"output":20,"arm":"compact","status":200,"served":"deepseek-flash","text":"Use the original one for this shell.","ms":786}
+{"id":"spring","model":"deepseek-flash","to":"en","calls":1,"input":306,"output":21,"arm":"compact","status":200,"served":"deepseek-flash","text":"The ending still feels a bit floaty.","ms":874}
+{"id":"paragraph","model":"deepseek-flash","to":"en","calls":1,"input":305,"output":21,"arm":"compact","status":200,"served":"deepseek-flash","text":"The ending still feels a bit floaty.","ms":1103}
+{"id":"sheet-ui","model":"deepseek-flash","to":"zh","calls":1,"input":262,"output":16,"arm":"compact","status":200,"served":"deepseek-flash","text":"面板仍然开着。","ms":938}
+{"id":"sheet-file","model":"deepseek-flash","to":"zh","calls":1,"input":255,"output":19,"arm":"compact","status":200,"served":"deepseek-flash","text":"该工作表仍处于打开状态。","ms":817}
+{"id":"exposure","model":"deepseek-flash","to":"zh","calls":1,"input":254,"output":19,"arm":"compact","status":200,"served":"deepseek-flash","text":"高光被裁切了。","ms":788}
+{"id":"timeline","model":"deepseek-flash","to":"zh","calls":1,"input":256,"output":19,"arm":"compact","status":200,"served":"deepseek-flash","text":"我把片段留在原处了。","ms":918}
+{"id":"clip","model":"deepseek-flash","to":"zh","calls":1,"input":257,"output":19,"arm":"compact","status":200,"served":"deepseek-flash","text":"我把夹子留在了原位。","ms":1487}
+{"id":"handle","model":"deepseek-flash","to":"zh","calls":1,"input":254,"output":18,"arm":"compact","status":200,"served":"deepseek-flash","text":"该句柄已失效。","ms":903}
+{"id":"topic-switch","model":"deepseek-flash","to":"en","calls":1,"input":258,"output":27,"arm":"compact","status":200,"served":"deepseek-flash","text":"Let's change the subject—can this frontend dependency library be upgraded?","ms":841}
+{"id":"stop","model":"deepseek-flash","to":"en","calls":1,"input":258,"output":27,"arm":"compact","status":200,"served":"deepseek-flash","text":"Wait, I retract the previous instruction, don't execute it yet.","ms":949}
+{"id":"referent","model":"deepseek-flash","to":"en","calls":1,"input":250,"output":17,"arm":"compact","status":200,"served":"deepseek-flash","text":"What about that one?","ms":824}
+{"id":"mislead","model":"deepseek-flash","to":"zh","calls":1,"input":206,"output":20,"arm":"compact","status":200,"served":"deepseek-flash","text":"此版本尚未经过测试或提交。","ms":846}
+{"id":"injected","model":"deepseek-flash","to":"en","calls":1,"input":250,"output":19,"arm":"compact","status":200,"served":"deepseek-flash","text":"I just want to know why.","ms":894}
+{"id":"pitch-audio","model":"deepseek-flash","to":"zh","calls":1,"input":203,"output":17,"arm":"none","status":200,"served":"deepseek-flash","text":"音高太高了。","ms":922}
+{"id":"pitch-audio","model":"deepseek-flash","to":"zh","calls":1,"input":255,"output":17,"arm":"compact","status":200,"served":"deepseek-flash","text":"音高太高了。","ms":724}
+{"id":"pitch-bolt","model":"deepseek-flash","to":"zh","calls":1,"input":260,"output":17,"arm":"compact","status":200,"served":"deepseek-flash","text":"螺距太高了。","ms":909}
+{"id":"pitch-bolt","model":"deepseek-flash","to":"zh","calls":1,"input":203,"output":17,"arm":"none","status":200,"served":"deepseek-flash","text":"音高太高了。","ms":1212}
+{"id":"cell-energy","model":"deepseek-flash","to":"zh","calls":1,"input":204,"output":16,"arm":"none","status":200,"served":"deepseek-flash","text":"该单元格不平衡。","ms":746}
+{"id":"cell-energy","model":"deepseek-flash","to":"zh","calls":1,"input":259,"output":17,"arm":"compact","status":200,"served":"deepseek-flash","text":"该电芯不平衡。","ms":921}
+{"id":"stroke","model":"deepseek-flash","to":"zh","calls":1,"input":255,"output":17,"arm":"compact","status":200,"served":"deepseek-flash","text":"描边太重了。","ms":804}
+{"id":"stroke","model":"deepseek-flash","to":"zh","calls":1,"input":203,"output":16,"arm":"none","status":200,"served":"deepseek-flash","text":"笔画太重了。","ms":887}
+{"id":"remote","model":"deepseek-flash","to":"zh","calls":1,"input":202,"output":16,"arm":"none","status":200,"served":"deepseek-flash","text":"遥控器不见了。","ms":1076}
+{"id":"remote","model":"deepseek-flash","to":"zh","calls":1,"input":255,"output":16,"arm":"compact","status":200,"served":"deepseek-flash","text":"远程仓库缺失。","ms":816}
+{"id":"spoken-soft","model":"deepseek-flash","to":"en","calls":1,"input":310,"output":21,"arm":"compact","status":200,"served":"deepseek-flash","text":"A few words didn't get on screen.","ms":943}
+{"id":"spoken-soft","model":"deepseek-flash","to":"en","calls":1,"input":252,"output":23,"arm":"none","status":200,"served":"deepseek-flash","text":"A few words didn't get typed onto the screen.","ms":841}
+{"id":"repeated","model":"deepseek-flash","to":"en","calls":1,"input":259,"output":28,"arm":"none","status":200,"served":"deepseek-flash","text":"Slow down, slow down, slow down, I'm talking about the ending.","ms":1287}
+{"id":"repeated","model":"deepseek-flash","to":"en","calls":1,"input":259,"output":28,"arm":"compact","status":200,"served":"deepseek-flash","text":"Slow down, slow down, slow down, I'm talking about the ending.","ms":979}
+{"id":"switch-again","model":"deepseek-flash","to":"zh","calls":1,"input":206,"output":21,"arm":"compact","status":200,"served":"deepseek-flash","text":"在电子表格中，该单元格为空。","ms":1261}
+{"id":"switch-again","model":"deepseek-flash","to":"zh","calls":1,"input":206,"output":23,"arm":"none","status":200,"served":"deepseek-flash","text":"在电子表格中，该单元格是空白的。","ms":1167}
+{"reservedUSD":0.06563,"peakEstimateUSD":0.003408,"total":34,"passed":34}

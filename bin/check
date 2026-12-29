@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# A single offline entry point. There is deliberately no client or real API mode.
+set -euo pipefail
+cd -- "$(dirname -- "$0")/.."
+if [[ $# -gt 0 && ( $# -ne 1 || $1 != '--timing' ) ]]; then
+  echo '用法 bash bin/check [--timing]' >&2
+  exit 2
+fi
+node -e 'if(parseInt(process.versions.node)<24)process.exit(1)' || { echo '需要 Node 24+' >&2; exit 1; }
+printf '\n离线回归 · 合成样本和模拟宿主\n'
+node --test tests/*.test.mjs
+printf '\n隔离回归 · 无客户端的临时根目录\n'
+python3 -I -B lab/test_cage.py
+python3 -I -B lab/test_window.py
+python3 -I -B lab/cage.py mock
+if [[ ${1:-} == '--timing' ]]; then
+  printf '\n计时对照 · 两种工作进程用同一个本地模拟服务\n'
+  node bench/transport.mjs
+fi

@@ -1,0 +1,96 @@
+PASS uid=2000 PID=1 isolated user/net/mnt/pid/uts/ipc, no capabilities, seccomp inherited, private root + PTY, no host FD
+PASS loopback reachable; host sentinel refused; IPv4/IPv6 unreachable; VSOCK, packet and netlink denied
+PASS private devpts + tmux UTF-8 subprocess round trip
+PASS local gateway token / SSE / progress + tools / choices / permission fixture / 400 / disconnect / timeout / translation / cache
+PASS held Node worker / split and combined frames / cache / different session rejected
+
+Verified separate client copy e102f57520196574
+PASS uid=2000 PID=1 isolated user/net/mnt/pid/uts/ipc, no capabilities, seccomp inherited, private root + PTY, no host FD
+PASS loopback reachable; host sentinel refused; IPv4/IPv6 unreachable; VSOCK, packet and netlink denied
+PASS private devpts + tmux UTF-8 subprocess round trip
+PASS plugin validate (local profile only)
+Native
+PASS terminal response
+timing ms {'translator': [], 'gateway': 266, 'english_seen': 525, 'expected': 525, 'translation_requests': 0}
+PASS native control received original Chinese
+warm five ms native [{"gateway": 254, "english": 384, "target": 384, "calls": 0}, {"gateway": 171, "english": 343, "target": 343, "calls": 0}, {"gateway": 159, "english": 305, "target": 305, "calls": 0}, {"gateway": 156, "english": 343, "target": 343, "calls": 0}, {"gateway": 111, "english": 251, "target": 251, "calls": 0}]
+PASS native five complete turns
+CC Trans 7352da0
+PASS terminal response
+timing ms {'translator': [112, 966], 'gateway': 556, 'english_seen': 878, 'expected': 1069, 'translation_requests': 2}
+PASS candidate received English
+warm five ms cc-trans [{"gateway": 305, "english": 518, "target": 567, "calls": 2}, {"gateway": 170, "english": 336, "target": 482, "calls": 2}, {"gateway": 231, "english": 508, "target": 606, "calls": 2}, {"gateway": 203, "english": 438, "target": 587, "calls": 2}, {"gateway": 204, "english": 391, "target": 576, "calls": 2}]
+PASS cc-trans five complete turns
+cc-trans input translation failure {'gateway_requests': 1, 'raw_chinese': True, 'translation_requests': 2}
+CC Translate prototype
+PASS local worker ready without transmitting draft before Enter
+PASS terminal response
+timing ms {'translator': [222, 749], 'gateway': 544, 'english_seen': None, 'expected': 879, 'translation_requests': 2}
+PASS Chinese user echo
+PASS one session worker after initial reply
+PASS gateway English only
+PASS English transcript
+ctrl+o assistant Chinese
+PASS Ctrl+O exposes original English input and returns without translation calls
+PASS bilingual
+warm five ms prototype [{"gateway": 214, "english": null, "target": 480, "calls": 2}, {"gateway": 246, "english": null, "target": 543, "calls": 2}, {"gateway": 235, "english": null, "target": 540, "calls": 2}, {"gateway": 257, "english": null, "target": 482, "calls": 2}, {"gateway": 261, "english": null, "target": 542, "calls": 2}]
+PASS prototype five complete turns
+PASS resume with cached answer and original prompt, no translation API
+PASS one debounced request before enter
+PASS reuse exact preview plus one response
+PASS same single worker across resume reads, preview and reply
+PASS first paste begins a delayed preview
+PASS old preview completed after final paste
+PASS two spoken pastes combined, no stale or duplicate message
+PASS review leaves original draft without dispatch
+PASS native Tab accepts and edits without sending
+review gateway counts [0, 1, 1, 0]
+PASS only manually edited English entered the turn
+PASS review command arguments and local hint absent in next gateway conversation
+PASS first Enter presents English only
+PASS second Enter reuses reviewed English once with Chinese echo
+PASS two follow-ups once and in order, gateway
+PASS two English queued_command bodies on disk
+PASS Chinese echoes after delivery
+PASS native choice with translated multiline descriptions
+PASS answer value Blue, no translated label
+PASS free-form remains an untouched tool result
+PASS failed translation retained draft, no dispatch
+PASS output failure keeps original
+PASS display retry without resubmitting
+PASS one verified prefix, visibly incomplete
+long response ms {'first': 4480, 'full': 5203}
+PASS long reply with code at 76 columns, no extra translation request
+PASS all 36 numbered paragraphs displayed once in order, code unchanged after resize
+PASS bracketed paste translated, fenced code intact
+PASS local voice spelling hint before submission
+PASS typing does not call translator by default
+warm input ms {'translator': 106, 'gateway': 244}
+PASS proper name unchanged and no suggestion in transcript
+PASS rename verb translated, both original paths local to translator
+PASS one fixed topic label each way, no previous sentence sent
+PASS reversed approval condition retained in composer and never dispatched
+recalled draft language zh
+PASS Up retrieved the queued prompt
+recall {'main': 1, 'delta': [0, 0, 0, 1], 'topic_present': [False]}
+PASS gateway sees replacement only
+PASS only replacement delivered on disk
+PASS removed draft does not bias the next translation
+PASS translator 429 retried once, one English dispatch
+blocked after ms 8060
+PASS stalled translation leaves draft in composer
+PASS mock generated a late reply
+PASS no late submission and no automatic resend
+PASS one explicit retry submitted English once
+PASS two simultaneous clients use distinct config, gateway, model and worker
+PASS same source reached each local gateway in its own English variant
+PASS two independent transcripts
+PASS second opt-out leaves first worker alive
+PASS native compact wrote a boundary with local mock summary
+PASS English user message after compact, mock summary in gateway context
+PASS native API error left intact, not sent to translator
+PASS permission prompt retains command
+PASS decline from native prompt
+PASS session worker stopped on opt-out
+prototype messages {'with_tools': 38, 'without_tools': 6, 'aux_contains_first_en': 1, 'other_fixture_flags': []}
+PASS no tested raw prompts, display translation, suggestion or refused content in observed messages

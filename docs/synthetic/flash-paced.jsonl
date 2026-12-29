@@ -1,0 +1,7 @@
+{"id":"ask","model":"deepseek-flash","to":"en","calls":1,"input":267,"output":36,"status":200,"served":"deepseek-flash","text":"Wait, can we leave that one alone for now? I haven't decided yet.","ms":773}
+{"id":"short","model":"deepseek-flash","to":"en","calls":1,"input":250,"output":15,"status":200,"served":"deepseek-flash","text":"What else?","ms":2376}
+{"id":"technical","model":"deepseek-flash","to":"en","calls":1,"input":288,"output":54,"status":200,"served":"deepseek-flash","text":"First look at `git diff --stat` and ./草稿/文案.md, don't change `renderCard()`; If it exceeds 12.50%, stop.","ms":1346}
+{"id":"design","model":"deepseek-flash","to":"en","calls":1,"input":303,"output":89,"status":200,"served":"deepseek-flash","text":"I'm not trying to make it fancier. When turning the page, first let the secondary notes fade out; don't change the position of the body text, and keep the line spacing too. Wait until the finger is released before the page number appears, so my gaze isn't pulled away halfway through reading.","ms":950}
+{"id":"response","model":"deepseek-flash","to":"zh","calls":1,"input":221,"output":35,"status":200,"served":"deepseek-flash","text":"这个修复看起来很有希望，但我还没有确认原因。没有部署任何东西。","ms":1533}
+{"id":"table","model":"deepseek-flash","to":"zh","calls":1,"input":268,"output":90,"status":200,"served":"deepseek-flash","text":"| 更改 | 状态 |\n| --- | --- |\n| 草稿恢复 | 未测试 |\n| 导出 | 已通过 |","ms":1179}
+{"reservedUSD":0.011575,"peakEstimateUSD":0.000862,"total":6,"passed":6}

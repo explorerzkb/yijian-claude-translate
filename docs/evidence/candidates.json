@@ -1,0 +1,61 @@
+{
+  "checkedUtc": "2026-12-29",
+  "scope": "GitHub latest visible commit from each repository, no ranking or endorsement",
+  "repositories": [
+    {
+      "name": "whiteCcinn/claude-interaction-translator",
+      "sha": "58a29a2f367cc57bcea041f1f26ce231d33179b8",
+      "committed": "2026-12-25T03:42:27Z"
+    },
+    {
+      "name": "jhao0413/sermo",
+      "sha": "e2cca9f1d2de5bdbc194cc358cc9a4a59d0fbb21",
+      "committed": "2026-11-14T11:47:30Z"
+    },
+    {
+      "name": "againest1/bilingual-view",
+      "sha": "92e972b043325e103eb1f209e6e700cefb9355cc",
+      "committed": "2026-12-28T06:38:38Z"
+    },
+    {
+      "name": "kelisisuoer/claude-zh-translate",
+      "sha": "64716a990c1ea3561ef805b46db436afc7419355",
+      "committed": "2026-10-11T00:53:26Z"
+    },
+    {
+      "name": "midagedev/cc-trans",
+      "sha": "7352da02a5bebc3dc753a88ef8d8264b5464511e",
+      "committed": "2026-11-24T10:38:04Z"
+    },
+    {
+      "name": "JrCx7scC/claude-code-fanyi",
+      "sha": "dea8e05b3556d473bf07f1d40c2ab98cb8789db9",
+      "committed": "2026-10-03T12:22:15Z"
+    },
+    {
+      "name": "zchhaano/LinguaBridge",
+      "sha": "4d4c0d0c4eb0b58732b7deff4932e3106a1e3597",
+      "committed": "2026-12-27T21:18:04Z"
+    },
+    {
+      "name": "LeekJay/session-translator",
+      "sha": "788de57291432c774dfefc9ab435b3d088a329aa",
+      "committed": "2026-11-23T05:37:20Z"
+    },
+    {
+      "name": "velonica0/claude-zh-bridge",
+      "sha": "fbb3cc785618d5cefe545d5d30e9988e3ed4782e",
+      "committed": "2026-12-25T02:00:49Z"
+    },
+    {
+      "name": "AceSilent/quick-translate",
+      "sha": "c5d251f3c8075beda78a44646615599ee42628c6",
+      "committed": "2026-10-22T11:13:12Z"
+    },
+    {
+      "name": "CreeperZzz/prompt-translator",
+      "sha": "6373ac0eefb827bdc7561fa1ecc1359917a2acad",
+      "committed": "2026-11-27T13:51:05Z"
+    }
+  ]
+}
