@@ -30,7 +30,17 @@ test('实验室的副本包含每个插件模块，语料工具和外部评测�
 const evidence=JSON.parse(read('../docs/evidence/types.json'))
 test('接口摘要涵盖所有当前渲染点，公开类型不能自行扩大客户端名单',()=>{
   assert.ok(versions.includes(evidence.version))
-  assert.ok(!versions.includes(evidence.comparison.version))
+  assert.deepEqual(versions,[evidence.version,evidence.comparison.version])
+  for (const [name,checks] of [
+    ['native',['PASS answer value Blue','PASS two English queued_command','PASS native compact','PASS no saved or cancelled edit']],
+    ['surfaces',['PASS Alt+Z/X','PASS Alt+C','PASS confirmed F9 follow-up']]
+  ]) {
+    const log=read('../docs/evidence/'+name+'-v05.txt')
+    assert.ok(log.includes('Verified separate client copy b4867406bbf4053e'))
+    assert.equal(log.match(/PASS uid=2000 PID=1/g)?.length,2)
+    assert.doesNotMatch(log,/FAIL|Traceback/)
+    for (const check of checks) assert.ok(log.includes(check),check)
+  }
   const modules=read('hooks/register.mjs')+read('hooks/surfaces.mjs')
   const components=[...modules.matchAll(/on\('ui.render',\{component:'(\w+)'/g)].map(m=>'ui.'+m[1])
   assert.deepEqual(components.sort(),Object.keys(evidence.shapes).filter(x=>x.startsWith('ui.')).sort())

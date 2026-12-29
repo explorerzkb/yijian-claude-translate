@@ -6,7 +6,16 @@
 
 只看效果时，用 `node tests/demo.mjs`，不启动客户端。想亲手试时，在本机 WSL 项目目录用 `bash bin/try --window` 打开独立的[隔离终端](../lab/README.md)。这个入口会在两轮检查通过后运行 2.1.337 临时副本，只用本地模拟服务，不需要下面的安装和密钥步骤。下文供将来决定在普通 CC 上试用时参考，本轮未在真实 HOME 安装。
 
-### 生成独立副本
+### 推荐安装
+
+从仓库根目录运行 `bash bin/setup`。该步骤不启动客户端。每个配置有独立的目录，默认是 `~/.local/share/cc-translate/main`。在工作目录运行 `~/.local/share/cc-translate/main/start` 才会启动带译见的 Claude Code。首次运行时先核对服务地址，在隐藏提示中粘贴个人密钥。空回车取消，不会启动客户端。切勿把密钥发给 Agent。
+
+- 只检查本地设置用 `~/.local/share/cc-translate/main/start --doctor`。NEED_KEY 表示尚缺密钥，READY_LOCAL 仅表示文件就绪。两者都不会联网或启动客户端。
+- 只录入或更换密钥用 `~/.local/share/cc-translate/main/start --key`。默认直连 DeepSeek，使用自己的额度。切换服务商先修改本配置的 config.json，再核对新地址。
+- 更新时再次运行 `bash bin/setup`，保留设置和旧构建。最新构建中的 `previous-start` 可以启动上一版。默认安装不更改现有命令。用原入口可停用。确认不再需要后，关闭相关会话，在仓库运行 `bash bin/stage remove main` 删除该配置及其密钥。
+- 独立实例可以用 `bash bin/setup second`，将上面的 main 换成 second。
+
+### 手动生成独立副本
 
 在 WSL 项目根目录运行 `bash bin/stage prepare main`。要求 Linux 文件系统和 Node 24+。只写入 `~/.local/share/cc-translate/main/`。每次生成新 build，保留旧 build 和现有配置。记下输出的 build 路径。源码中的 Node 路径留空，直接加载源码目录无法正常工作。
 
@@ -37,7 +46,7 @@
 
 只在决定试用的**新会话**给已有启动命令追加 `--plugin-dir "<上一步打印的 build 绝对路径>"`。别名与原来的 CLAUDE_CONFIG_DIR 保持不变。另一组入口使用 `prepare second` 和该配置自己的密钥。不要给同一个会话叠加多份改写输入的插件。
 
-先输入 `/zh` 确认状态和版本。未见插件正常响应时不要依赖翻译或拦截。当前只将已测试的 2.1.337 列入版本清单。加载了插件且钩子正常时，其他版本的普通中文输入会被拒绝。CC 自己禁用了插件、策略禁止加载、宿主跳过钩子等情况下，这些保护可能根本不存在。
+先输入 `/zh` 确认状态和版本。未见插件正常响应时不要依赖翻译或拦截。当前版本清单包含 Linux 2.1.337 和 2.1.358。加载了插件且钩子正常时，其他版本的普通中文输入会被拒绝。CC 自己禁用了插件、策略禁止加载、宿主跳过钩子等情况下，这些保护可能根本不存在。
 
 - 在会话里用 `/zh off` 停止转换，之后按原文发送。重新启用不会补发历史。命令不卸载插件，也不删除缓存。
 - 关闭试用会话，下一次不带插件参数即可撤回。选择旧 build 的路径可回滚代码，配置文件为同一配置下的构建共用。

@@ -1,0 +1,40 @@
+PASS uid=2000 PID=1 isolated user/net/mnt/pid/uts/ipc, no capabilities, seccomp inherited, private root + PTY, no host FD
+PASS loopback reachable; host sentinel refused; IPv4/IPv6 unreachable; VSOCK, packet and netlink denied
+PASS private devpts + tmux UTF-8 subprocess round trip
+PASS hands-on relay in private PTY / UTF-8 / cursor keys / bracketed paste / resize
+PASS local gateway token / SSE / progress + tools / choices / permission fixture / 400 / disconnect / timeout / translation / cache
+PASS held Node worker / split and combined frames / cache / different session rejected
+mock PTY 110 | Cogitating…  深思 (12s · 300 tokens) esc to interrupt · 中断 模型 · /model
+mock PTY 72 | Cogitating…  深思 (12s · 300 tokens) esc to interrupt · 中断 模型 · /model
+mock PTY 64 | Cogitating… (12s · 300 tokens) esc to interrupt /model
+mock PTY 48 | Cogitating… (12s · 300 tokens) esc to interrupt /model
+mock PTY 92 | Cogitating…  深思 (12s · 300 tokens) esc to interrupt · 中断 模型 · /model
+PASS synthetic render host in real PTY / CJK words / native labels / resize
+
+Verified separate client copy b4867406bbf4053e
+PASS uid=2000 PID=1 isolated user/net/mnt/pid/uts/ipc, no capabilities, seccomp inherited, private root + PTY, no host FD
+PASS loopback reachable; host sentinel refused; IPv4/IPv6 unreachable; VSOCK, packet and netlink denied
+PASS private devpts + tmux UTF-8 subprocess round trip
+PASS plugin validate (local profile only)
+PASS builtin command still visible, no dispatch
+PASS command menu dismissed
+PASS suspended tool for display checks
+PASS status word at 110 columns
+PASS status word at 60 columns
+PASS status word at 100 columns
+PASS resize did not use translation backend
+PASS local status recall
+PASS native prompt, complete command and local explanation visible together
+PASS original prompt declined, no known local annotations sent to either mock service
+PASS Alt+Z/X toggle both directions without model calls
+PASS finished Chinese draft, no request yet
+PASS Alt+C shows English above the intact draft, no dispatch
+PASS one Enter confirms the Alt+C translation once
+PASS F9 then Tab edits English without sending it
+PASS manual version only in synthetic user history
+PASS early Enter during F9 preview keeps the draft, no dispatch or duplicate translation
+PASS editing invalidates the old F9 suggestion
+PASS F9 cancellation leaves the draft untouched
+PASS active turn held for F9 follow-up
+PASS F9 review while busy, no early submission
+PASS confirmed F9 follow-up reached the local gateway once in English

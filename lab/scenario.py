@@ -30,9 +30,9 @@ def wait_for(token,seconds=8):
     deadline=time.monotonic()+seconds
     while time.monotonic()<deadline:
         page=screen()
-        if token in page:return page
+        if any(t in page for t in (token if isinstance(token,tuple) else (token,))):return page
         time.sleep(.08)
-    need(False,'missing '+token)
+    need(False,'missing '+str(token))
 def launch(options):
     mux('new-session','-d','-s','lab','-x','110','-y','32','/bin/bash --noprofile --norc')
     enter('exec /usr/bin/claude --permission-mode default '+options)
@@ -536,6 +536,12 @@ def check_surfaces(server):
     time.sleep(.8)
     need(not Path('/work/synthetic-only').exists() and not server.ui_leak,
          'original prompt declined, no known local annotations sent to either mock service')
+    before=(len(server.events),server.translations)
+    for key,label in [('M-z','输入原样发送'),('M-x','回复原文'),('M-z','输入自动翻译'),('M-x','回复中文')]:
+        mux('send-keys',key)
+        wait_for(label,3)
+        time.sleep(.35)
+    need(before==(len(server.events),server.translations),'Alt+Z/X toggle both directions without model calls')
     check_draft_key(server)
     close()
 
@@ -548,16 +554,16 @@ def check_draft_key(server):
     mux('send-keys','-l',REVIEW_OK)
     time.sleep(.45)
     need(server.translations==baseline,'finished Chinese draft, no request yet')
-    mux('send-keys','F9')
+    mux('send-keys','M-c')
     page=wait_for('Tab 改英文')
     need(REVIEW_OK in page and DICT[REVIEW_OK] in page and len(server.events)==count and
-         server.translations==baseline+1,'F9 shows English above the intact draft, no dispatch')
+         server.translations==baseline+1,'Alt+C shows English above the intact draft, no dispatch')
     mux('send-keys','Enter')
     wait_for('已保留交互逻辑。')
     time.sleep(.5)
     seen=server.matches[-1]
     need(len(server.events)==count+1 and seen[DICT[REVIEW_OK]][1]==1 and seen[REVIEW_OK][1]==0
-         and server.translations==baseline+2,'one Enter confirms the F9 translation once')
+         and server.translations==baseline+2,'one Enter confirms the Alt+C translation once')
     mux('send-keys','-l',REVIEW)
     time.sleep(.25)
     mux('send-keys','F9')
@@ -731,7 +737,7 @@ def run(endurance=False,soak_mode=None,benchmark=None,surfaces=False,play=False)
     page=wait_for('选哪种颜色')
     need('Blue' in page and '蓝色' in page and '自填内容将原样发送' in page and ' / 保留原有尺寸' in page and '�' not in page,
          'native choice with translated multiline descriptions')
-    wait_for('Enter to select')
+    wait_for(('Enter to select','enter to select'))
     time.sleep(.55)
     n=len(server.events)
     mux('send-keys','Enter')
@@ -741,7 +747,7 @@ def run(endurance=False,soak_mode=None,benchmark=None,surfaces=False,play=False)
     need(len(server.events)==n+1 and server.events[-1][2:]==(True,True,False),'answer value Blue, no translated label')
     time.sleep(1)
     enter('请让我选择。')
-    wait_for('Type something.')
+    wait_for(('Type something.','Type something else'))
     time.sleep(.55)
     mux('send-keys','Down','Down')
     time.sleep(.3)

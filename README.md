@@ -26,12 +26,24 @@ node tests/demo.mjs
 
 The animation shows captured output from the local fixture and simulated host. See the [isolated-client lab](lab/README.md) for the native interface trial.
 
+## Install
+
+Use Node.js 24+ on WSL or Linux. Download and unpack the [preview](https://github.com/explorerzkb/yijian-claude-translate/releases). From the extracted directory run:
+
+```bash
+bash bin/setup
+```
+
+Run `~/.local/share/cc-translate/main/start` in your working directory. Check the provider address, then enter your own DeepSeek API key at the hidden prompt. An empty line exits. The provider bills your account. Check `/zh` inside the session. Your existing launcher stays unchanged. A local coding assistant can also follow [the setup guide](agent.md).
+
 ## Use it in a conversation
 
-Write normally and press Enter. To inspect an English draft, press F9, then Enter to confirm or Tab to edit. Follow-ups use the native queue.
+Write normally and press Enter. To inspect an English draft, press Alt+C or F9, then Enter to confirm or Tab to edit. Follow-ups use the native queue.
 
 | Command | What it does |
 | --- | --- |
+| Alt+Z / F7 | Toggle input translation. When off, Chinese is sent verbatim. |
+| Alt+X / F8 | Toggle original text and your last translated view |
 | /zh both | Read Chinese and English together; keep code once |
 | /zh en /zh zh | Show original English or return to Chinese |
 | /zh retry | Retry a display translation without rerunning the task |
@@ -41,7 +53,7 @@ If a translation fails, a draft stays unsent, or the original response stays vis
 
 ## Current scope
 
-Experimental v0.4.0. WSL2 / Linux Claude Code 2.1.337 was tested in isolation against simulated services. This is not a production-account validation. Newer client versions and recent shortcut changes have not been verified on a real client.
+Experimental v0.5.0. Tested on an isolated WSL2 / Linux 2.1.358 client with local simulated services, including the Alt shortcuts. Linux 2.1.337 retains its previous isolation results. Live accounts, real end-to-end model behavior and other builds remain unverified.
 
 - [Setup, privacy, and rollback](docs/use.md)
 - [Interface and keyboard details](docs/reading.md)

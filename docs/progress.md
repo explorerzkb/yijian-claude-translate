@@ -1,10 +1,8 @@
 # 译见 · 2026-12-29 UTC
 
-## 当前开发版
+## 0.5.0 预览版
 
-Alt+Z 切输入，Alt+X 切回复，Alt+C 核对。F7、F8、F9 备用。F1 和 F10 仅在实验室生效。Ctrl+] 已交还原生。151 项 Node 测试、11 项窗口测试通过。新键位尚未在真实 CC 验证。此阶段未启动 CC。
-
-本地 Git 已建立。三个存档与 snapshot/pause、snapshot/v0.3.0、snapshot/v0.4.0 的文件内容逐项一致。b3d5dc9 是加入 Alt 键前的独立开关版本。开工先检查 Git，按阶段提交，默认不推送。
+先读[中文首页](../README.zh-CN.md)和[验证记录](verification.md)。安装用 `bash bin/setup`。Alt+Z 切输入，Alt+X 切回复，Alt+C 核对，F7、F8、F9 备用。Linux 2.1.358 已通过双重隔离下的模拟服务回放。2.1.337 保留已有支持。下方为旧版记录。
 
 ## 0.4.0 历史验证记录
 

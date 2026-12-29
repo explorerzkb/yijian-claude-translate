@@ -46,6 +46,8 @@ python3 -I -B lab/cage.py client \
   --expected-sha256 e102f5752019657477a0f39f9c8eed2bab7bf99e6adbbe4be10f939a8990e282
 ```
 
+复现 0.5.0 的 2.1.358 检查时，将上面的文件名改为 `2.1.358`，摘要换成 `b4867406bbf4053e627d466a46dde08b509962e4f0cd240deefc08ed440617d5`。分别执行普通回放和附加 `--surfaces` 的回放。交互体验窗口仍固定使用 2.1.337。
+
 对照程序不下载仓库。可用[固定版本表](../docs/evidence/candidates.json)中的离线检出目录。只复制 [CC Trans](cc-trans.sha256) 和 [Interaction Translator](interaction.sha256) 清单中通过 SHA-256 核对的文件。只在笼内调整候选 manifest 的默认值。CC Trans 7352da0 用本地 OpenAI 端点和 translated 视图，关闭预译和 Haiku 回退。Interaction Translator 58a29a2 用本地 API、中文输入、英文对话、自动触发和 display-only 中文。钩子源文件不改，逐个运行，绝不叠装。
 
 当前摘要只对应上述已核验的 Linux 构建。脚本要求显式传递预期摘要。不要自动取当前文件的哈希来填充这个参数。不同构建应重新核对来源与兼容性。
