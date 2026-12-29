@@ -1,7 +1,7 @@
 # Security
 
-This is an experimental local translation plugin. Do not include API keys, prompts, private conversations or proprietary code in issues or screenshots. Please use a minimal synthetic reproduction.
+This is an experimental local translation plugin. Leave API keys, prompts, private conversations and proprietary code out of issues and screenshots, even when reporting a bug. Use a short, made-up example that reproduces the problem.
 
-Remote translation sends text to the configured provider. See [the data boundary](docs/use.md#什么时候会发送什么). If a key was exposed, revoke it with your provider. The native client's account and permissions are separate.
+Remote translation sends text to the provider you configure. See [what gets sent and when](docs/use.md#什么时候会发送什么) for details. If a key is exposed, revoke it with your provider. Claude Code manages its own account and permissions separately.
 
-For security reports, use GitHub private vulnerability reporting when enabled. Do not post exploit details or credentials publicly.
+For security reports, use GitHub’s private vulnerability reporting feature if it’s enabled. Never post exploit details or credentials publicly.

@@ -1,7 +1,17 @@
 # 译见 · yi-jian 0.5.0 实验版
 
-Claude Code 终端的中英文对话翻译插件。当前只允许 Linux 2.1.337 和 2.1.358，已用隔离临时副本和本地模拟服务验证。中文写完按 Alt+C 或 F9 先看英文，确认才回车，Tab 可编辑英文。输入 /zh 查看状态，/zh both 按段对照，/zh words 回看状态词，单独输入 /zh check 可预先指定核对下一条普通中文输入。/zh off 关闭转换。不要用它测试真实密钥或敏感内容。
+译见在 Claude Code 终端里翻译中英文对话。目前仅支持 Linux 版 Claude Code 2.1.337 和 2.1.358。测试使用隔离的临时副本和本地模拟服务。请勿使用真实密钥或敏感内容做测试。
 
-英文状态词形参考 [beingcognitive/claude-code-spinner](https://github.com/beingcognitive/claude-code-spinner/tree/ca0f82657edf9acfc6780a3f6b8febd16269748a)（Unlicense）和 [Mods 类型](https://github.com/anthropics/claude-code/blob/v2.1.337/mods/types/claude-code.d.ts)。中文短释及用例为本项目编写。状态词是语言趣味，实际操作请核对原生工具与权限提示。
+写完中文，按 Alt+C 或 F9 就能先看英文。确认无误再回车，想自己改英文就按 Tab。
 
-The Mod translates ordinary composer prompts before submission. Assistant translations stay on the local display. Original tool calls and permission decisions are left to the native client. A session-scoped Node worker sends selected prose to the configured translation endpoint. The source checkout is inactive until staged. Never put credentials inside this directory.
+- `/zh` 查看当前状态。
+- `/zh both` 按段对照中英文。
+- `/zh words` 回看最近的英文状态词。
+- 单独输入 `/zh check`，下一条普通中文消息会先显示英文，等你确认后再发。
+- `/zh off` 关闭翻译。
+
+英文状态词形参考了 [beingcognitive/claude-code-spinner](https://github.com/beingcognitive/claude-code-spinner/tree/ca0f82657edf9acfc6780a3f6b8febd16269748a)（Unlicense）和 [Mods 类型](https://github.com/anthropics/claude-code/blob/v2.1.337/mods/types/claude-code.d.ts)，中文短释和用例由本项目编写。状态词释义只供学词，实际操作请以原生工具和权限提示为准。
+
+Yi Jian translates ordinary messages into English before Claude Code receives them. Chinese translations of replies appear only on your screen. Claude Code handles tool calls and permission prompts. Each session has its own Node.js worker, which sends selected text to your chosen translation service.
+
+The plugin stays inactive until you stage it. Never store credentials in this directory.
