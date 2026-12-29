@@ -1,12 +1,20 @@
-# Yi Jian · 译见
+<h1 align="center">译见 · Yi Jian</h1>
 
-Think in Chinese. Work with Claude Code in English.
+<p align="center">Think in Chinese. Work with Claude Code in English.</p>
+
+<p align="center">
+  <a href="https://github.com/explorerzkb/yijian-claude-translate/releases"><img alt="Preview release" src="https://img.shields.io/github/v/release/explorerzkb/yijian-claude-translate?include_prereleases&style=flat-square&label=preview&color=598d80"></a>
+  <a href="https://github.com/explorerzkb/yijian-claude-translate/actions/workflows/test.yml"><img alt="Offline tests" src="https://github.com/explorerzkb/yijian-claude-translate/actions/workflows/test.yml/badge.svg"></a>
+  <a href="https://nodejs.org/"><img alt="Node 24+" src="https://img.shields.io/badge/Node-24%2B-52665d?style=flat-square"></a>
+  <a href="docs/verification.md"><img alt="WSL2 Linux" src="https://img.shields.io/badge/WSL2-Linux-596d80?style=flat-square"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/explorerzkb/yijian-claude-translate?style=flat-square&color=777d88"></a>
+</p>
+
+<p align="center"><a href="README.zh-CN.md">简体中文</a> · <a href="使用说明.md">Usage</a> · <a href="docs/verification.md">Verification</a></p>
 
 A translation layer for the native terminal. Type, dictate, and send follow-ups in Chinese. Ordinary prompts are translated into English before submission; replies are translated for local display. The editor, queue, tools, and permissions remain Claude Code's.
 
-![Offline demo](assets/demo.gif)
-
-[简体中文](README.zh-CN.md) · [Usage (中文)](使用说明.md) · [Verification](docs/verification.md)
+<p align="center"><img src="assets/demo.gif" alt="Offline terminal demo" width="840"></p>
 
 ## Try the demo
 
