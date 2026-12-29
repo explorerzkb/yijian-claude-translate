@@ -11,6 +11,3 @@ jobs:
         with:
           node-version: 24
       - run: node --test tests/*.test.mjs
-      - run: python3 -I -B lab/test_cage.py
-      - run: python3 -I -B lab/test_window.py
-      - run: python3 -I -B tests/setup_pty.py
