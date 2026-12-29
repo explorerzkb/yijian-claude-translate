@@ -7,7 +7,7 @@
   <a href="https://github.com/explorerzkb/yijian-claude-translate/actions/workflows/test.yml"><img alt="Offline tests" src="https://github.com/explorerzkb/yijian-claude-translate/actions/workflows/test.yml/badge.svg"></a>
   <a href="https://nodejs.org/"><img alt="Node 24+" src="https://img.shields.io/badge/Node-24%2B-52665d?style=flat-square"></a>
   <a href="docs/verification.md"><img alt="WSL2 Linux" src="https://img.shields.io/badge/WSL2-Linux-596d80?style=flat-square"></a>
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/explorerzkb/yijian-claude-translate?style=flat-square&color=777d88"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MITNC--1.0-777d88?style=flat-square"></a>
 </p>
 
 <p align="center"><a href="README.md">English</a> · <a href="使用说明.md">使用说明</a> · <a href="docs/verification.md">验证记录</a></p>
@@ -52,4 +52,4 @@ node tests/demo.mjs
 
 使用远程翻译服务时，需要翻译的自然语言会发送给配置的服务。草稿预译默认关闭。复杂字面量请使用反引号或围栏；不适合处理敏感内容。普通对话使用英文，文件、工具结果和其他入口仍有独立语境。
 
-译见是独立项目，与 Anthropic 无关联。代码采用 MIT 许可。
+译见是独立项目，与 Anthropic 无关联。从 0.5.0 预览版起采用 [MITNC-1.0](LICENSE) 公开源码，排除 Anthropic 等指定主体。已发布的 0.4.0 预览版保留[原 MIT 授权](LICENSE-MIT-v0.4.0)。

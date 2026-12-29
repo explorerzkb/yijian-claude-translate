@@ -7,7 +7,7 @@
   <a href="https://github.com/explorerzkb/yijian-claude-translate/actions/workflows/test.yml"><img alt="Offline tests" src="https://github.com/explorerzkb/yijian-claude-translate/actions/workflows/test.yml/badge.svg"></a>
   <a href="https://nodejs.org/"><img alt="Node 24+" src="https://img.shields.io/badge/Node-24%2B-52665d?style=flat-square"></a>
   <a href="docs/verification.md"><img alt="WSL2 Linux" src="https://img.shields.io/badge/WSL2-Linux-596d80?style=flat-square"></a>
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/explorerzkb/yijian-claude-translate?style=flat-square&color=777d88"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MITNC--1.0-777d88?style=flat-square"></a>
 </p>
 
 <p align="center"><a href="README.zh-CN.md">简体中文</a> · <a href="使用说明.md">Usage</a> · <a href="docs/verification.md">Verification</a></p>
@@ -50,4 +50,4 @@ Experimental v0.4.0. WSL2 / Linux Claude Code 2.1.337 was tested in isolation ag
 
 Remote translation sends selected natural-language text to the configured provider. Unsubmitted draft translation is off by default. Preserve complex literals with backticks or fenced code; do not use sensitive material. Files, tool results and other entry points are not necessarily English.
 
-Independent project, not affiliated with Anthropic. MIT license.
+Independent project, not affiliated with Anthropic. [MITNC-1.0](LICENSE) · source available. [v0.4.0-preview](LICENSE-MIT-v0.4.0) retains its MIT terms.
