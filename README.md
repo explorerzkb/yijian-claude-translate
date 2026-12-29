@@ -12,64 +12,76 @@
 
 <p align="center"><a href="README.zh-CN.md">简体中文</a> · <a href="使用说明.md">Usage</a> · <a href="docs/verification.md">Verification</a></p>
 
-Type or dictate in Chinese, right where you normally use Claude Code. Yi Jian translates ordinary messages into English before sending them and shows you a Chinese translation of each reply. The English stays in the conversation. You can switch back to it whenever you like.
+I often dictate changes to Claude Code in Chinese. Halfway through describing how an animation should feel, I’ll think of two more things. Leave the colours alone. And keep the button the same size.
 
-If you think of something while Claude is working, type your follow-up and press Enter. Claude Code still handles editing, queuing, tool calls and permissions.
+I built Yi Jian so I could get all that down in my own words and still keep the conversation in English. It’s a Claude Code plugin that translates ordinary messages into English as you send them. You read the replies in Chinese, in the same terminal. The Chinese version of each reply is for display only. The English stays in the conversation history.
 
 <p align="center"><img src="assets/demo.gif" alt="Offline terminal demo" width="100%"></p>
 
-## Try the demo
+## A second look before you send
 
-Node.js 24+ is all you need for the offline demo. No Claude Code, subscription or API key required.
+Most of the time, just press Enter. If Claude’s already working, your follow-up goes into the usual queue. Claude Code still handles editing, tool calls and permissions.
+
+Every so often I want to check a particular phrase. Did ‘leave the colours alone’ come through clearly? That’s when I press **Alt+C** or **F9**, with the draft still in the input box. The English appears just above it. Press Enter to send it, or Tab to edit the English yourself.
+
+If you’d rather write in English for a while, go ahead. English messages pass straight through and you can carry on reading the replies in Chinese.
+
+| To do this | Use |
+| --- | --- |
+| Send messages exactly as typed, including Chinese | Alt+Z or F7 to switch input translation off or back on |
+| Glance at the original reply | Alt+X or F8. Press again to return to your Chinese or bilingual view |
+| Read both languages a paragraph at a time, with code shown once | `/zh both` |
+| Read replies in English or switch back to Chinese | `/zh en` or `/zh zh` |
+| Translate a reply again without repeating the task | `/zh retry` |
+| Turn translation off altogether | `/zh off` |
+
+## Try it offline
+
+With Node.js 24 or later installed, run this from the root of the repository. You don’t need Claude Code, a subscription or an API key.
 
 ```bash
 node tests/demo.mjs
 ```
 
-The recording uses a simulated terminal session and a fixed set of translations. To try the same idea in an isolated copy of Claude Code, see the [test lab](lab/README.md).
+The recording above uses a simulated terminal and pre-written translations. The [test lab](lab/README.md) lets you try the controls in an isolated copy of Claude Code.
 
-## Install
+## Set up Yi Jian for your own projects
 
-You’ll need Node.js 24 or later on WSL or Linux. Download the [preview](https://github.com/explorerzkb/yijian-claude-translate/releases), unpack it and run the following command in the extracted folder.
+You’ll need WSL or Linux and Node.js 24 or later. If you use a local coding assistant, you can give it [the installation instructions](agent.md) and enter the key yourself afterwards.
+
+To install it yourself, download the [preview](https://github.com/explorerzkb/yijian-claude-translate/releases), unpack it and run this in the extracted directory.
 
 ```bash
 bash bin/setup
 ```
 
-From your project directory, run `~/.local/share/cc-translate/main/start`. The first time you do this, check the address of the translation service before you paste your DeepSeek API key. The key won’t appear on screen. Press Enter with the field empty to cancel.
+Back in your project directory, run `~/.local/share/cc-translate/main/start`. Your usual Claude Code command is still available whenever you want to work without Yi Jian.
 
-Translation requests go directly to the provider and are billed to your account. Once Claude Code opens, type `/zh` to check that Yi Jian has loaded. You can still start Claude Code the way you did before.
+On first use, check the translation service address before pasting your DeepSeek API key. The terminal won’t echo the key. Leave the field blank and press Enter to cancel. Translation requests go directly to your chosen provider, who bills your account.
 
-If you’d prefer a local coding assistant to set things up, give it [these instructions](agent.md).
+Once Claude Code opens, type `/zh`. **If you get no response, hold off sending your message.** Yi Jian can only stop a failed translation from going through if the plugin has loaded and its submission hooks are working. In that case your draft stays in the input box, unsent. If a reply fails to translate, you can still read the original in full.
 
-## Use it in a conversation
+## What leaves your machine?
 
-Press Enter to send your message as usual. If you’d like to read the English first, press **Alt+C** or **F9** before sending. Your original stays in the input box, with the translation just above it. Press Enter to send it or Tab to edit the English.
+Your translation provider receives the text it translates, including messages you preview before sending and passages from Claude’s replies. Automatic translation of unfinished drafts is off. A reply can quote details from your project, so keep sensitive material out of the session.
 
-| Command | What it does |
-| --- | --- |
-| Alt+Z / F7 | Toggle input translation. Turn it off to send Chinese as written |
-| Alt+X / F8 | Switch between the original text and your previous Chinese or bilingual view |
-| `/zh both` | Read each paragraph in both languages. Code blocks appear only once |
-| `/zh en` · `/zh zh` | Show the original English or switch back to Chinese |
-| `/zh retry` | Retry the translation of a reply without running the task again |
-| `/zh off` | Turn off translation and send messages as written |
+Only ordinary conversation is translated into English. Files, tool results and answers you type into selection dialogues can still contain Chinese. Put anything that needs to stay exactly as written in backticks or a fenced code block.
 
-With the plugin loaded and its hooks active, a failed translation of your message leaves the draft in the input box, unsent. If a reply can’t be translated, you can still read the full original.
+## What we’ve tested
 
-## Current scope
+We ran the v0.5.0 preview in an isolated copy of Claude Code 2.1.358 for Linux under WSL2. We sent messages, queued follow-ups, resumed sessions and tried the Alt shortcuts. Our results for 2.1.337 come from earlier tests.
 
-We tested the v0.5.0 preview on an isolated copy of Claude Code for Linux (2.1.358) under WSL2. The tests covered ordinary messages, queued follow-ups, resuming a session and the Alt shortcuts. Support for 2.1.337 is based on earlier tests.
+We used the real client with local stand-ins for both the model and the translation service. We haven’t tested the whole exchange with a live account and both services online, or verified other client builds.
 
-Both the model and the translation service were simulated. We haven’t tested other builds or run the whole workflow with a live account and both services online.
+### Further reading in Chinese
 
 - [Setup, privacy and rollback](docs/use.md)
-- [Interface and keyboard details](docs/reading.md)
-- [Test evidence and limitations](docs/verification.md)
-- [Translation quality](docs/quality.md)
+- [Terminal layout and keyboard shortcuts](docs/reading.md)
+- [Test results and limitations](docs/verification.md)
+- [Translation quality and examples of mistakes](docs/quality.md)
 
-Yi Jian sends the text it needs to translate to your chosen provider. Automatic translation of unfinished drafts is off by default. Wrap text that needs to stay exactly as written in backticks or a fenced code block. Keep sensitive material out of the session.
+## Why does a Claude Code plugin say ‘NO CLAUDE’?
 
-Only ordinary messages are translated into English. Files, tool results and text entered elsewhere may still be in other languages.
+**You can use Yi Jian with Claude Code. That doesn’t give Anthropic a licence to use Yi Jian.**
 
-Yi Jian is an independent project with no affiliation to Anthropic. The source is available under [MITNC-1.0](LICENSE). [v0.4.0-preview](LICENSE-MIT-v0.4.0) retains its original MIT licence.
+Yi Jian is an independent project with no affiliation to Anthropic. From the 0.5.0 preview onwards, the source is available under [MITNC-1.0](LICENSE), which excludes Anthropic and the other parties named in the licence. [v0.4.0-preview](LICENSE-MIT-v0.4.0) retains its original MIT licence.
